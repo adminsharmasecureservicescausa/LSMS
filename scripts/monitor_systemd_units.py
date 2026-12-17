@@ -50,11 +50,12 @@ except:
                          "/usr/lib/systemd/user",
                          "/usr/lib/systemd/network",
                          "/usr/local/lib/systemd/system",
-                         "/usr/local/lib/systemd/user"
+                         "/usr/local/lib/systemd/user",
                          "/usr/local/lib/systemd/network",
                          "/lib/systemd/system",
                          "/lib/systemd/user",
-                         "/lib/systemd/network"]
+                         "/lib/systemd/network",
+                         "/run/systemd/system"]
 
 
 def _get_system_unit_files() -> Dict[str, str]:
